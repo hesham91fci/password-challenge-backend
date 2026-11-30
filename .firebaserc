@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "password-challenge-55651"
+    "default": "password-challenge-55651",
+    "development": "password-challenge-55651",
+    "production": "squad-guess"
   }
 }

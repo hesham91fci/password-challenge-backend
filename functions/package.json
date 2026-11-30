@@ -9,6 +9,8 @@
     "shell": "npm run build && firebase functions:shell",
     "start": "npm run shell",
     "deploy": "firebase deploy --only functions",
+    "deploy:dev": "firebase deploy --only functions,database --project development",
+    "deploy:prod": "firebase deploy --only functions,database --project production",
     "logs": "firebase functions:log"
   },
   "engines": {
